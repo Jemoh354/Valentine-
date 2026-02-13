@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Lovely Wifey Rose - Valentine's Gift</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes floatDown {
+            0% {
+                transform: translateY(-50px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .slide-fade {
+            animation: slideFade 1s ease-in-out;
+        }
+        
+        @keyframes slideFade {
+            from { opacity: 0; transform: translateX(20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-red-50 via-rose-50 to-pink-50 relative overflow-x-hidden">
+    <!-- Floating Hearts Animation -->
+    <div id="floating-hearts" class="fixed inset-0 pointer-events-none z-0"></div>
+
+    <!-- Decorative Roses Background -->
+    <div class="fixed inset-0 pointer-events-none z-0 opacity-10">
+        <div class="absolute top-10 left-10 text-red-300 text-6xl">🌹</div>
+        <div class="absolute top-32 right-20 text-red-300 text-4xl">🌸</div>
+        <div class="absolute bottom-20 left-20 text-red-300 text-5xl">🌹</div>
+        <div class="absolute bottom-40 right-10 text-red-300 text-3xl">🌸</div>
+        <div class="absolute top-1/2 left-1/4 text-red-300 text-4xl">🌹</div>
+        <div class="absolute top-1/3 right-1/3 text-red-300 text-5xl">🌸</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/70 backdrop-blur-md z-50 border-b border-red-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-heart text-red-500 text-xl"></i>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent">
+                        My Lovely Wifey Rose
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#memories" class="text-gray-700 hover:text-red-600 transition-colors font-medium">Memories</a>
+                    <a href="#together" class="text-gray-700 hover:text-red-600 transition-colors font-medium">Together</a>
+                    <a href="#rose" class="text-gray-700 hover:text-red-600 transition-colors font-medium">Wifey Rose</a>
+                    <a href="#family" class="text-gray-700 hover:text-red-600 transition-colors font-medium">Family</a>
+                    <a href="#message" class="text-gray-700 hover:text-red-600 transition-colors font-medium">Message</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="mb-12">
+                <div class="inline-flex items-center justify-center w-24 h-24 bg-gradient-to-r from-red-500 to-pink-600 rounded-full mb-8 shadow-2xl">
+                    <i class="fas fa-heart text-white text-2xl animate-pulse"></i>
+                </div>
+                <h1 class="text-6xl md:text-7xl font-bold bg-gradient-to-r from-red-600 via-pink-600 to-rose-500 bg-clip-text text-transparent mb-6 leading-tight">
+                    My Lovely Wifey Rose
+                </h1>
+                <p class="text-2xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                    Happy Valentine's Day to the love of my life
+                </p>
+            </div>
+            
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-2xl border border-red-100 max-w-3xl mx-auto transform hover:scale-105 transition-all duration-500">
+                <div class="flex justify-center mb-6">
+                    <i class="fas fa-star text-red-400 text-xl mx-1"></i>
+                    <i class="fas fa-star text-red-400 text-xl mx-1"></i>
+                    <i class="fas fa-star text-red-400 text-xl mx-1"></i>
+                </div>
+                <i class="fas fa-heart text-red-500 text-4xl mx-auto mb-6"></i>
+                <blockquote class="text-2xl italic text-gray-700 leading-relaxed mb-6">
+                    "The day I first saw you was the best day of my life - September 11th, 2016"
+                </blockquote>
+                <p class="text-red-600 font-semibold text-lg">- Always yours, always</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Memories Carousel - Full Screen Slideshow -->
+    <section id="memories" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-800 mb-16">Our Precious Memories</h2>
+            <div class="relative overflow-hidden rounded-3xl bg-white/80 backdrop-blur-sm p-8 shadow-2xl border border-red-100">
+                <div class="relative w-full h-96 md:h-[500px] lg:h-[600px] overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-100">
+                        <img src="https://i.imgur.com/l5qhVcg.jpg" alt="Memory 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/wxQ61Zb.jpg" alt="Memory 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/tshG9pz.jpg" alt="Memory 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/m0yERsg.jpg" alt="Memory 4" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="w-3 h-3 rounded-full bg-red-500 scale-125"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Together Carousel -->
+    <section id="together" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-800 mb-16">Our Time Together</h2>
+            <div class="relative overflow-hidden rounded-3xl bg-white/80 backdrop-blur-sm p-8 shadow-2xl border border-red-100">
+                <div class="relative w-full h-96 md:h-[500px] lg:h-[600px] overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-100">
+                        <img src="https://i.imgur.com/l5qhVcg.jpg" alt="Together 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/lArBoyq.jpg" alt="Together 2" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="w-3 h-3 rounded-full bg-red-500 scale-125"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rose Carousel -->
+    <section id="rose" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-800 mb-16">My Beautiful Wifey Rose</h2>
+            <div class="relative overflow-hidden rounded-3xl bg-white/80 backdrop-blur-sm p-8 shadow-2xl border border-red-100">
+                <div class="relative w-full h-96 md:h-[500px] lg:h-[600px] overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-100">
+                        <img src="https://i.imgur.com/2IQj596.jpg" alt="Wifey Rose 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/fSUTJk8.jpg" alt="Wifey Rose 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/VKdeL1D.jpg" alt="Wifey Rose 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/JKN86Pq.jpg" alt="Wifey Rose 4" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="w-3 h-3 rounded-full bg-red-500 scale-125"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Carousel -->
+    <section id="family" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-800 mb-16">Our Beautiful Family</h2>
+            <div class="relative overflow-hidden rounded-3xl bg-white/80 backdrop-blur-sm p-8 shadow-2xl border border-red-100">
+                <div class="relative w-full h-96 md:h-[500px] lg:h-[600px] overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-100">
+                        <img src="https://i.imgur.com/5O5wFPr.jpg" alt="Family 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 transition-opacity duration-1000 opacity-0">
+                        <img src="https://i.imgur.com/m35RmLN.jpg" alt="Family 2" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="w-3 h-3 rounded-full bg-red-500 scale-125"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Message -->
+    <section id="message" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-gradient-to-r from-red-500 via-pink-500 to-rose-600 rounded-3xl p-12 text-white text-center shadow-2xl transform hover:scale-105 transition-all duration-500">
+                <i class="fas fa-comment-alt text-5xl mx-auto mb-8 text-white/80"></i>
+                <h2 class="text-4xl font-bold mb-8">A Message Just For You, Wifey Rose</h2>
+                <p class="text-xl leading-relaxed mb-8 font-light">
+                    My dearest Wifey Rose, you are the light of my life, the love of my existence. Every day with you is a blessing, and I cherish every moment we share. Happy Valentine's Day to the most beautiful woman in the world. I'll never forget September 11th, 2016 - the day my life changed forever when I first saw you.
+                </p>
+                <button id="open-message-btn" class="bg-white text-red-600 px-10 py-4 rounded-full font-semibold text-lg hover:bg-red-50 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Open My Heart
+                </button>
+                <div id="special-message" class="hidden mt-8 p-8 bg-white/20 rounded-2xl backdrop-blur-sm border border-white/30 transform hover:scale-105 transition-transform duration-300">
+                    <p class="text-2xl italic font-light">My dearest Wifey Rose, we have made beautiful memories and a beautiful love story with a huge blessing, our son. I am grateful for all the ups and downs we've gone through. I appreciate every effort you put into me and for being the light in my darkest moments. You are my rock, my anchor, my everything. I will make it up big time to you. I just love you - you are for real. Through every challenge and triumph, you've been my constant source of strength and joy. You are my heart, my soul, my forever. I promise to cherish and love you for all eternity. With all my love, always.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-900 text-white relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="flex items-center justify-center space-x-3 mb-6">
+                <i class="fas fa-heart text-red-500 text-2xl animate-pulse"></i>
+                <span class="text-2xl font-bold">My Lovely Wifey Rose</span>
+                <i class="fas fa-heart text-red-500 text-2xl animate-pulse"></i>
+            </div>
+            <p class="text-gray-300 text-lg">Made with ❤️ for my beautiful Wifey Rose</p>
+            <p class="text-gray-400 mt-2 text-lg">You</p>
+            <div class="mt-8 flex justify-center space-x-2">
+                <i class="fas fa-star text-red-400 text-xl"></i>
+                <i class="fas fa-star text-red-400 text-xl"></i>
+                <i class="fas fa-star text-red-400 text-xl"></i>
+                <i class="fas fa-star text-red-400 text-xl"></i>
+                <i class="fas fa-star text-red-400 text-xl"></i>
+            </div>
+            <p class="text-gray-400 mt-8 text-sm">This Valentine's Gift for YOU - James Code Lab Signature</p>
+        </div>
+    </footer>
+
+    <script>
+        // Generate floating hearts
+        function generateHearts() {
+            const container = document.getElementById('floating-hearts');
+            for (let i = 0; i < 30; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'absolute text-red-400 text-xl';
+                heart.innerHTML = '❤️';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                heart.style.animation = `floatDown ${Math.random() * 5 + 4}s linear infinite`;
+                heart.style.animationDelay = Math.random() * 5 + 's';
+                heart.style.opacity = Math.random() * 0.5 + 0.3;
+                heart.style.top = '-50px';
+                heart.style.filter = 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))';
+                container.appendChild(heart);
+            }
+        }
+
+        // Slide show functionality
+        function setupSlideshow() {
+            const sections = ['memories', 'together', 'rose', 'family'];
+            
+            sections.forEach(sectionId => {
+                const section = document.getElementById(sectionId);
+                const slides = section.querySelectorAll('.absolute.inset-0');
+                const dots = section.querySelectorAll('button.w-3.h-3');
+                let currentIndex = 0;
+                
+                function nextSlide() {
+                    slides[currentIndex].classList.remove('opacity-100');
+                    slides[currentIndex].classList.add('opacity-0');
+                    dots[currentIndex].classList.remove('bg-red-500', 'scale-125');
+                    dots[currentIndex].classList.add('bg-gray-300');
+                    
+                    currentIndex = (currentIndex + 1) % slides.length;
+                    
+                    slides[currentIndex].classList.remove('opacity-0');
+                    slides[currentIndex].classList.add('opacity-100');
+                    dots[currentIndex].classList.remove('bg-gray-300');
+                    dots[currentIndex].classList.add('bg-red-500', 'scale-125');
+                }
+                
+                // Auto slide every 6 seconds
+                setInterval(nextSlide, 6000);
+                
+                // Add click events to dots
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        slides[currentIndex].classList.remove('opacity-100');
+                        slides[currentIndex].classList.add('opacity-0');
+                        dots[currentIndex].classList.remove('bg-red-500', 'scale-125');
+                        dots[currentIndex].classList.add('bg-gray-300');
+                        
+                        currentIndex = index;
+                        
+                        slides[currentIndex].classList.remove('opacity-0');
+                        slides[currentIndex].classList.add('opacity-100');
+                        dots[currentIndex].classList.remove('bg-gray-300');
+                        dots[currentIndex].classList.add('bg-red-500', 'scale-125');
+                    });
+                });
+            });
+        }
+
+        // Message functionality
+        function setupMessage() {
+            const btn = document.getElementById('open-message-btn');
+            const msg = document.getElementById('special-message');
+            let isOpen = false;
+            
+            btn.addEventListener('click', () => {
+                if (isOpen) {
+                    msg.classList.add('hidden');
+                    btn.textContent = 'Open My Heart';
+                } else {
+                    msg.classList.remove('hidden');
+                    btn.textContent = 'Hide Special Message';
+                }
+                isOpen = !isOpen;
+            });
+        }
+
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            generateHearts();
+            setupSlideshow();
+            setupMessage();
+        });
+    </script>
+</body>
+</html>
